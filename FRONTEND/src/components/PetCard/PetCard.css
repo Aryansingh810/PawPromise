@@ -1,0 +1,60 @@
+.horizontal-card {
+  background-color: #ffffff;
+  border-radius: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
+.horizontal-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.image-wrapper {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%; /* Perfect circle */
+  overflow: hidden;
+  flex-shrink: 0;
+  border: 4px solid #ffc107;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.pet-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-body {
+  padding-left: 0.5rem;
+}
+
+.card-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #1a2e6c;
+}
+
+.card-text {
+  font-size: 1rem;
+  color: #333;
+}
+
+.card-text strong {
+  color: #d63384;
+}
+
+.text-muted {
+  font-size: 0.9rem;
+  color: #6c757d !important;
+}
+
+h2.text-center {
+  font-weight: bold;
+  color: #d63384;
+}

@@ -1,0 +1,44 @@
+.paw-footer {
+  background-color: #1a2e6c;
+  color: #f8f9fa;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.paw-footer a {
+  color: #f8f9fa;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.paw-footer a:hover {
+  color: orange;
+  text-decoration: underline;
+}
+
+
+.paw-footer .social-icons a {
+  margin-right: 16px;
+  font-size: 18px;
+  color: #f8f9fa;
+  border: none;
+  background: none;
+  pointer-events: auto;
+}
+
+.paw-footer .social-icons a:hover {
+  color: #f8f9fa;
+  border: none;
+  background: none;
+  text-decoration: none;
+}
+
+.paw-footer h6 {
+  color: #ffb3c1;
+}
+
+
+.paw-footer .footer-bottom {
+  background-color: #172759;
+  color: #ccc;
+  font-size: 0.9rem;
+}
