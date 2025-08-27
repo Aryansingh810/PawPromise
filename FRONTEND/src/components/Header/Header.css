@@ -1,12 +1,12 @@
 .header {
   height: 34vw;
   margin: 0 auto 40px auto;
-  background-image: url('./Header.jpg'); 
   background-repeat: no-repeat;
   background-size: cover;
   background-position: center;
   position: relative;
 }
+
 
 .header-contents {
   position: absolute;

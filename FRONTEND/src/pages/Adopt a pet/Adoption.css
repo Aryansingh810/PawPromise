@@ -1,12 +1,12 @@
 .adoption-container {
   display: flex;
   padding: 40px;
-  gap: 40px;
+  gap: 60px;
   flex-wrap: wrap;
 }
 
 .filter-box {
-  margin-top: 20px;
+  margin-top: 150px;
   width: 260px;
   padding: 20px;
   background: #f9f9f9;
@@ -65,7 +65,7 @@
 }
 
 .section-title {
-  margin-bottom: 30px;
+  margin-bottom: 50px;
   font-size: 28px;
   font-weight: 700;
   text-align: center;

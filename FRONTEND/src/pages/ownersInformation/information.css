@@ -1,0 +1,95 @@
+.information {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.information form {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 550px;
+}
+
+.information form p {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.information input,
+.information textarea,
+.information select {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  font-size: 15px;
+  background: #fafafa;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.information textarea {
+  resize: none;
+}
+
+/* Style dropdown arrow and height */
+.information select {
+  height: 45px;  /* match input height */
+  appearance: none;  /* remove default browser styling */
+  background-color: #fafafa;
+  cursor: pointer;
+}
+
+/* Optional: gray placeholder look for first option */
+.information select option[value=""] {
+  color: #888;
+}
+
+/* Image Upload */
+.info-img-upload {
+  text-align: center;
+}
+
+.info-img-upload label {
+  cursor: pointer;
+  display: inline-block;
+}
+
+.info-img-upload img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px dashed #ff914d;
+  padding: 5px;
+  background: #fff;
+  transition: 0.3s;
+}
+
+.info-btn {
+  background: #ff914d;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.info-btn:hover {
+  background: #e97f3a;
+}
+
+.flex-col {
+  display: flex;
+  flex-direction: column;
+}
